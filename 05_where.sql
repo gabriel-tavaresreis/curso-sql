@@ -2,7 +2,7 @@ SELECT *
 
 FROM produtos
 
-
+WHERE
 
 
 
